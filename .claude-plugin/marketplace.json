@@ -1,0 +1,17 @@
+{
+  "name": "wenjuan-marketplace",
+  "owner": {
+    "name": "wenjuanwang",
+    "email": "wenjuan@idiaoyan.com"
+  },
+  "plugins": [
+    {
+      "name": "wenjuan-survey-plugin",
+      "source": {
+        "source": "github",
+        "repo": "wenjuanwang/wenjuan-survey-plugin"
+      },
+      "description": "A Claude plugin for Wenjuan scenarios, supporting surveys, exams and assessments, collection forms, voting campaigns, satisfaction studies, online payment collection, and 360 evaluations."
+    }
+  ]
+}
