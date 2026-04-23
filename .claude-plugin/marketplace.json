@@ -8,8 +8,8 @@
     {
       "name": "wenjuan-survey-plugin",
       "source": {
-        "source": "github",
-        "repo": "wenjuanwang/wenjuan-survey-plugin"
+        "source": "url",
+        "url": "https://github.com/wenjuanwang/wenjuan-survey-plugin.git"
       },
       "description": "A Claude plugin for Wenjuan scenarios, supporting surveys, exams and assessments, collection forms, voting campaigns, satisfaction studies, online payment collection, and 360 evaluations."
     }
